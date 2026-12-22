@@ -475,6 +475,7 @@ $total_user = mysqli_num_rows($hasil);
             <a href="pesanan.php">Data Pesanan</a>
             <a href="data-user.php" class="active">Data Pengguna</a>
             <a href="laporan.php">Laporan Transaksi</a>
+            <a href="export-database.php">Export Database</a>
         </nav>
 
         <div class="sidebar-bottom">

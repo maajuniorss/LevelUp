@@ -552,6 +552,7 @@ if (!empty($gambar)) {
             <a href="laporan.php">
                 Laporan Transaksi
             </a>
+            <a href="export-database.php">Export Database</a>
 
         </nav>
 

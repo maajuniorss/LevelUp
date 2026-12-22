@@ -438,6 +438,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <a href="pesanan.php">Data Pesanan</a>
             <a href="data-user.php" class="active">Data Pengguna</a>
             <a href="laporan.php">Laporan Transaksi</a>
+            <a href="export-database.php">Export Database</a>
         </nav>
 
         <div class="sidebar-bottom">

@@ -651,6 +651,7 @@ $hasil = mysqli_stmt_get_result($query);
             <a href="laporan.php" class="active">
                 Laporan Transaksi
             </a>
+            <a href="export-database.php">Export Database</a>
 
         </nav>
 

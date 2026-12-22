@@ -473,6 +473,7 @@ $data_pesanan = mysqli_stmt_get_result($query);
             <a href="laporan.php">
                 Laporan Transaksi
             </a>
+            <a href="export-database.php">Export Database</a>
         </nav>
 
         <div class="sidebar-bottom">
