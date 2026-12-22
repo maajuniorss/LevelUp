@@ -1,0 +1,5 @@
+{
+  "name": "levelup-gaming-store",
+  "private": true,
+  "engines": { "node": "22.x" }
+}

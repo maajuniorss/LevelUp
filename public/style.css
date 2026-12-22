@@ -1,0 +1,358 @@
+
+/* =========================================
+   LEVELUP GAMING STORE
+   DARK GAMING + NEON GREEN THEME
+   ========================================= */
+
+/* WARNA DASAR */
+
+body {
+    background-color: #10131a;
+    color: #ffffff;
+}
+
+/* HEADER DAN NAVBAR */
+
+.header {
+    background-color: #171d29;
+    border-bottom: 1px solid #2a3240;
+}
+
+.logo {
+    color: #ffffff;
+}
+
+.logo span {
+    color: #00d084;
+}
+
+.navbar a {
+    color: #c4cbd6;
+}
+
+.navbar a:hover {
+    color: #00d084;
+}
+
+.navbar a:focus-visible,
+.logo:focus-visible,
+.btn:focus-visible,
+.product-btn:focus-visible {
+    outline-color: #00d084;
+}
+
+/* HERO BANNER */
+
+.hero {
+    background:
+        radial-gradient(
+            circle at 85% 50%,
+            #145c48 0%,
+            transparent 42%
+        ),
+        linear-gradient(
+            120deg,
+            #10131a,
+            #172a27
+        );
+}
+
+.subtitle {
+    color: #00d084;
+}
+
+.hero h1 span {
+    color: #00d084;
+}
+
+.hero-description,
+.hero-benefits {
+    color: #c4cbd6;
+}
+
+.btn {
+    background-color: #00d084;
+    color: #10131a;
+}
+
+.btn:hover {
+    background-color: #00b875;
+}
+
+/* GALERI HERO */
+
+.gallery-card {
+    background-color: #19212e;
+    border-color: #ffffff20;
+}
+
+.gallery-card::after {
+    background: linear-gradient(
+        transparent,
+        #10131ae8
+    );
+}
+
+/* SECTION */
+
+.section {
+    background-color: #10131a;
+    color: #ffffff;
+}
+
+.section-title h2 {
+    color: #ffffff;
+}
+
+.section-title p {
+    color: #aab4c3;
+}
+
+/* KATEGORI */
+
+.category-card {
+    background-color: #19212e;
+    border: 1px solid #2b3748;
+}
+
+.category-card:hover {
+    border-color: #00d084;
+    box-shadow: 0 10px 25px #00000035;
+}
+
+.category-card h3 {
+    color: #ffffff;
+}
+
+.category-card p {
+    color: #aab4c3;
+}
+
+/* KATALOG PRODUK */
+
+.product-card {
+    background-color: #19212e;
+    border: 1px solid #2b3748;
+}
+
+.product-card:hover {
+    border-color: #00d084;
+    box-shadow: 0 12px 28px #00000045;
+}
+
+.product-card img {
+    background-color: #171d29;
+}
+
+.product-info h3 {
+    color: #ffffff;
+}
+
+.category-label {
+    background-color: #203b35;
+    color: #00d084;
+}
+
+.price {
+    color: #00d084;
+}
+
+.product-btn {
+    border-color: #00d084;
+    color: #00d084;
+}
+
+.product-btn:hover {
+    background-color: #00d084;
+    color: #10131a;
+}
+
+/* TENTANG KAMI */
+
+.about {
+    background-color: #171d29;
+    color: #ffffff;
+}
+
+.about > p {
+    color: #c4cbd6;
+}
+
+/* KONTAK */
+
+.contact p {
+    color: #c4cbd6;
+}
+
+.contact a {
+    color: #00d084;
+}
+
+.contact a:hover {
+    color: #ffffff;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #0b0f16;
+    color: #aab4c3;
+    border-top: 1px solid #2a3240;
+}
+
+.footer > a:last-child {
+    color: #00d084;
+}
+
+.footer > a:last-child:hover {
+    color: #ffffff;
+}
+
+/* TABEL */
+
+table {
+    background-color: #19212e;
+    color: #ffffff;
+}
+
+th,
+td {
+    border: 1px solid #303b4c;
+}
+
+th {
+    background-color: #203b35;
+    color: #00d084;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #171d29;
+}
+
+tbody tr:hover {
+    background-color: #203b35;
+}
+
+/* FORM INPUT */
+
+form input,
+form select,
+form textarea {
+    background-color: #171d29;
+    color: #ffffff;
+    border: 1px solid #354154;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #8993a5;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #00d084;
+    box-shadow: 0 0 0 3px #00d08425;
+}
+
+/* HALAMAN HERO PRODUK */
+
+.product-hero {
+    background: linear-gradient(
+        120deg,
+        #10131a,
+        #174b3b
+    );
+}
+
+.product-hero h1 span {
+    color: #00d084;
+}
+
+.product-hero > p:last-child {
+    color: #c4cbd6;
+}
+
+/* DETAIL PRODUK */
+
+.detail-section {
+    background-color: #10131a;
+    color: #ffffff;
+}
+
+.detail-image {
+    background-color: #19212e;
+    border: 1px solid #2b3748;
+}
+
+.detail-container .product-info {
+    color: #ffffff;
+}
+
+.detail-container .product-info h1,
+.detail-container .product-info h2,
+.detail-container .product-info h3 {
+    color: #ffffff;
+}
+
+.detail-container .product-info p {
+    color: #c4cbd6;
+}
+
+.detail-container .product-info .price {
+    color: #00d084;
+}
+
+/* TOMBOL KEMBALI */
+
+.detail-container .product-info a[href="produk.html"],
+.detail-container .product-info a[href="tabel-produk.html"] {
+    color: #c4cbd6;
+    border-color: #465164;
+}
+
+.detail-container .product-info a[href="produk.html"]:hover,
+.detail-container .product-info a[href="tabel-produk.html"]:hover {
+    background-color: #203b35;
+    border-color: #00d084;
+}
+
+/* TOMBOL TAMBAH, HAPUS, EDIT */
+
+.btn-tambah {
+    background-color: #00d084;
+    color: #10131a;
+}
+
+.btn-tambah:hover {
+    background-color: #00b875;
+}
+
+.btn-hapus {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.btn-edit {
+    background-color: #f59e0b;
+    color: #10131a;
+}
+
+/* VIDEO DAN MAP FOOTER */
+
+.footer-maps iframe,
+.footer-video iframe {
+    border: 1px solid #2b3748;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 500px) {
+    .category-card {
+        background-color: #19212e;
+    }
+
+    .product-card img {
+        background-color: #171d29;
+    }
+}
